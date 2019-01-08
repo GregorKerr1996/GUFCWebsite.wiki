@@ -3,7 +3,7 @@ So categories equivalent in text book will be:
 - General News
 - Events (do later)
 
-Match reports will have:
+Match reports will contain the equivalent to pages and have:
 - Title
 - Date
 - Text report
